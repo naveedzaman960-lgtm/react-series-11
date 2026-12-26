@@ -7,7 +7,7 @@ export const chats = [
     messagecount: 2
   },
   {
-    image: "https://i.pravatar.cc/150?img= a5",
+    image: "https://i.pravatar.cc/150?img= 5",
     name: "Sarah Ali",
     message: "I'll send you the files soon.",
     time: "5:45 PM",
