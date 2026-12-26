@@ -1,6 +1,6 @@
 import React from 'react'
 import SingleChat from './singleChat';
-import { chats } from './data';
+import { chats } from './Data';
 
 
 
