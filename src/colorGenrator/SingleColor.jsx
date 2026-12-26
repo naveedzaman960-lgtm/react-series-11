@@ -16,12 +16,10 @@ const SingleColor = ({rgb,hex,type}) => {
   return (
     <div style={{
         backgroundColor : `rgb(${rgb})`,
-    }} className={` ${type == 'shade' } p-20 group overflow-hidden rounded-md shadow-2xl relative`}>
-        {
-            copy ?
+    }} className={`${type === 'shade' ? 'text-white' : 'text-black'} p-20 group overflow-hidden rounded-md shadow-2xl relative`}>
        
         <IoCheckmarkDone  className='absolute cursor-pointer top-5 left-5 text-2xl group-hover:translate-y-0 transition-all duration-300  -translate-y-20' /> : <IoCopyOutline onClick={handleCopy}
-         className='absolute cursor-pointer top-5 left-5 text-2xl group-hover:translate-y-0 transition-all duration-300  -translate-y-20' /> }
+         className='absolute cursor-pointer top-5 left-5 text-2xl group-hover:translate-y-0 transition-all duration-300  -translate-y-20' /> 
         
 
         <h2 className="text-xl text-center ">#{hex}</h2>
