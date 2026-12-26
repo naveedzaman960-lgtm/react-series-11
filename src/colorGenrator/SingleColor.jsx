@@ -16,7 +16,7 @@ const SingleColor = ({rgb,hex,type}) => {
   return (
     <div style={{
         backgroundColor : `rgb(${rgb})`,
-    }} className=" p-20 group rounded-md shadow-2xl relative overflow-hidden"
+    }} className = {` ${type == "shade" ? "text-white" : "text-black"}  p-20 group rounded-md shadow-2xl relative overflow-hidden`} 
 >
        {copy ? (
         <IoCheckmarkDone className="absolute cursor-pointer group-hover:translate-y-0 transition-all duration-300 top-5 left-5 text-2xl -translate-y-20" />
