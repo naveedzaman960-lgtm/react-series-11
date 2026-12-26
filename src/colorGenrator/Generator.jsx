@@ -6,7 +6,7 @@ import SingleColor from './SingleColor';
 
 const Generator = () => {
 const [color,Setcolor] = useState ('');
-const [error,Seterror] = useState('false');
+const [error,Seterror] = useState(false);
 const [list,setList] = useState(new Values('green').all(1.0));
 
 
