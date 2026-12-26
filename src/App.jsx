@@ -14,7 +14,7 @@ import Cleanup from './hooks/useEffect/Cleanup';
 import Api from './apis/Api';
 import SingleChat from './wattsapp/singleChat';
 import SingleUser from './apis/SingleUser';
-import Inputs from './controlledinputs/inputs';
+import Inputs from './controlledInputs/inputs';
 import { Toaster } from 'react-hot-toast';
 import LoremGenerator from './controlledInputs/LoremGenerator';
 import Generator from './colorGenrator/Generator';
