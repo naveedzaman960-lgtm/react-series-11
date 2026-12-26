@@ -1,6 +1,6 @@
 import React from 'react';
 import { useState } from 'react';
-import Toast from 'react-hot-toast';
+import toast from 'react-hot-toast';
 import Values from 'values.js';
 import SingleColor from './SingleColor';
 
