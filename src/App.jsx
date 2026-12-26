@@ -11,7 +11,7 @@ import Navbar from './hooks/useState/Cheezious/Navbar';
 import Modal from './hooks/useState/Cheezious/Modal';
 import EffectBasics from './hooks/useEffect/EffectBasics';
 import Cleanup from './hooks/useEffect/Cleanup';
-import Api from './apis/api';
+import Api from './apis/Api';
 import SingleChat from './wattsapp/singleChat';
 import SingleUser from './apis/SingleUser';
 import Inputs from './controlledinputs/inputs';
